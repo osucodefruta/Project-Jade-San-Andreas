@@ -6,7 +6,7 @@ com auxílio do **ChatGPT/Codex** no desenvolvimento.
 CJ, taco e animações GTA, NPCs, inimigos,
 mapa com inimigos e jogadores e Analyzer de experiência.
 
-**[⬇ Baixar Project Jade San Andreas v1.0.1](https://github.com/osucodefruta/Project-Jade-San-Andreas/releases/download/v1.0.1/Project_Jade_San_Andreas_v1_0_1.zip)**
+**[⬇ Baixar Project Jade San Andreas v1.0.2](https://github.com/osucodefruta/Project-Jade-San-Andreas/releases/download/v1.0.2/Project_Jade_San_Andreas_v1_0_2.zip)**
 
 ![Painel de controle](painel.png)
 
@@ -47,7 +47,7 @@ Mesmo local e enquadramento, capturados em momentos diferentes. Os inimigos pode
 ## Como usar
 
 1. Instale e atualize o Project Jade pelo launcher oficial.
-2. Baixe **Project_Jade_San_Andreas_v1_0_1.zip** em **Releases → Assets**.
+2. Baixe **Project_Jade_San_Andreas_v1_0_2.zip** em **Releases → Assets**.
 3. Extraia o ZIP inteiro e abra **Iniciar.exe** com o jogo fechado na primeira vez.
 4. Entre com seu personagem. A preparação do carregador ocorre automaticamente.
 
@@ -70,8 +70,8 @@ M controla o mapa; L, o Analyzer; X, o agachamento do CJ.
 Preparado para o cliente v0.51. O iniciador localiza a versão instalada;
 alterações internas futuras do jogo podem exigir atualização do módulo.
 Testados: integridade, instalação inicial em pasta isolada, execução seguinte,
-controle de ativação, expiração da sessão e painel. O teste final em jogo
-deve ser feito antes de recomendar a versão a todos os usuários.
+controle de ativação, encerramento do iniciador, mudanças de relógio, falhas de leitura e painel.
+A validação prolongada dentro do jogo permanece em andamento.
 
 ## Integridade e procedência
 
