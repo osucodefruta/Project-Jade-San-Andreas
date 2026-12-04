@@ -10,6 +10,40 @@ mapa com inimigos e jogadores e Analyzer de experiência.
 
 ![Painel de controle](painel.png)
 
+## O mesmo Project Jade, outro visual
+
+O cenário e as regras continuam sendo os do Project Jade. Esta edição muda a apresentação local: CJ, taco, animações, NPCs e inimigos de San Andreas, além de sons, mapa e Analyzer.
+
+### Antes e depois
+
+Mesmo local e enquadramento, capturados em momentos diferentes. Os inimigos podem mudar de posição.
+
+| Visual original | Project Jade San Andreas |
+| --- | --- |
+| ![Personagem e inimigos originais](antes-original.png) | ![CJ, inimigos GTA, mapa e Analyzer](depois-san-andreas.png) |
+
+### Capturas reais do mod
+
+**CJ e Nell com o novo visual dos NPCs**
+
+![CJ junto de Nell e de um NPC GTA](npc-nell.png)
+
+**Os boxeadores da área de treinamento**
+
+![CJ e os boxeadores GTA](npc-boxeadores.png)
+
+**Inimigos com personagens de gangue**
+
+![CJ cercado por inimigos GTA](inimigos-gta.png)
+
+**CJ com o taco de beisebol**
+
+![CJ com o taco diante de um inimigo GTA](cj-inimigo.png)
+
+**O modelo GTA permanece durante a morte**
+
+![Inimigo caído mantendo a aparência GTA](inimigo-morte.png)
+
 ## Como usar
 
 1. Instale e atualize o Project Jade pelo launcher oficial.
